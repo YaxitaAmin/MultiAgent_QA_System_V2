@@ -1,0 +1,23 @@
+{
+  "session_id": "enhanced_qa_session_1754448190_cc17e7d1",
+  "goal": "Clocl alarm",
+  "success": false,
+  "success_score": 0.0,
+  "error": "'EnhancedIntelligentMock' object has no attribute 'analyze_and_adapt_complexity'",
+  "execution_time": 0.04857039451599121,
+  "android_world_results": {
+    "success": false,
+    "error": "'EnhancedIntelligentMock' object has no attribute 'analyze_and_adapt_complexity'"
+  },
+  "amapi_results": {
+    "error": "execution_failed"
+  },
+  "legacy_system_results": {
+    "error": "not_executed_due_to_failure"
+  },
+  "research_analytics": {
+    "research_insights_generated": 0,
+    "error_recovery_attempted": true
+  },
+  "timestamp": 1754448190.6293058
+}
